@@ -37,8 +37,3 @@ Welcome to the BlueJTelemetry wiki! How our program works is it sits silently in
   * aggregate: Calculates session statistics and metrics.
   * export: Generates the JSON and PDF output files.
 - src/test/java/: Unit tests mirroring the main code folders.
-
-
-Peter Gyan 816042384
-Rebekah 816042972
-Dike Hercules - 816043318
