@@ -1,4 +1,4 @@
-SYSTEM ARCHITECTURE AND DESIGN
+# Design And Architecture
 This document outlines the architectural structure, software design patterns, and SOLID principles applied in our implementation of BlueJ Telemetry.
 
 ## 1. Architectural Patterns
