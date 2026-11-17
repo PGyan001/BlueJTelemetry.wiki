@@ -23,20 +23,6 @@ How this document is designed:
 * How to Run and Set Up: Prerequisites, build, install into BlueJ, use, troubleshoot
 * Testing and Evaluation: Test suite, how to run it, coverage, traceability, demo-video link
 
-Repository Layout:
-BlueJTelemetry/
-├── pom.xml                      Maven build (Java 21, shade, JaCoCo gate)
-├── lib-repo/                    local Maven repo holding bluej-6.0.1.jar
-└── src/
-    ├── main/java/org/example/telemetry/
-    │   ├── extension/           BlueJ entry point, Tools menu, debug sink
-    │   ├── adapter/             translate BlueJ listener callbacks
-    │   ├── collector/           turn callbacks into TelemetryEvents
-    │   ├── events/              event model and sinks
-    │   ├── aggregate/           metrics computed from events
-    │   └── export/              JSON and PDF output
-    └── test/java/...            mirrors the main packages
-
 
 Peter Gyan 816042384
 Rebekah 816042972
