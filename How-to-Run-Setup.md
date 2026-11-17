@@ -18,18 +18,18 @@ This compiles the code, runs all unit tests, checks code coverage, and creates a
 target/BlueJTelemetry-1.0-SNAPSHOT.jar
 
 4. Install into BlueJ
-1. Close BlueJ completely
-2. Copy "target/BlueJTelemetry-1.0-SNAPSHOT.jar" into BlueJ's "extensions2" folder:
+* Close BlueJ completely
+* Copy "target/BlueJTelemetry-1.0-SNAPSHOT.jar" into BlueJ's "extensions2" folder:
    - For all users: Put it in the "extensions2" folder inside BlueJ's main installation "lib" directory (on macOS, right-click BlueJ.app -> Show Package Contents -> Contents/Resources/Java/extensions2).
    - For current user only: Put it in the "extensions2" folder inside your personal BlueJ user configuration directory.
-3. Open BlueJ.
-4. Go to BlueJ -> Preferences -> Extensions (or Tools -> Preferences -> Extensions on Windows/Linux) and verify that "Telemetry 1.0.0" is listed.
+* Open BlueJ.
+* Go to BlueJ -> Preferences -> Extensions (or Tools -> Preferences -> Extensions on Windows/Linux) and verify that "Telemetry 1.0.0" is listed.
 
 5. How to use it
-1. Open or create any BlueJ project and work normally (create classes, edit code, compile, and run methods). Recording happens automatically in the background.
-2. To export your data at any time, click Tools -> Export Telemetry (JSON + PDF). A pop-up will tell you where the files were saved.
-3. Closing a project will also trigger an automatic export.
-4. Files are saved inside a folder named "telemetry" within your BlueJ user configuration directory (e.g., telemetry-20261116-144157.json and telemetry-report-20261116-144157.pdf).
+* Open or create any BlueJ project and work normally (create classes, edit code, compile, and run methods). Recording happens automatically in the background.
+* To export your data at any time, click Tools -> Export Telemetry (JSON + PDF). A pop-up will tell you where the files were saved.
+* Closing a project will also trigger an automatic export.
+* Files are saved inside a folder named "telemetry" within your BlueJ user configuration directory (e.g., telemetry-20261116-144157.json and telemetry-report-20261116-144157.pdf).
 
 6. Setting Up Student ID
 The student ID printed in the reports defaults to "STUDENT_ID_PLACEHOLDER". Because version 1.0 does not have a settings screen, this can only be changed by manually adding a "studentId" property to BlueJ's user properties file.
